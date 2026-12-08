@@ -1,178 +1,206 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="340">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050810" />
-      <stop offset="50%" stop-color="#0B1120" />
-      <stop offset="100%" stop-color="#111827" />
-    </linearGradient>
-    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="50%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#E879F9" />
-    </linearGradient>
-    <linearGradient id="cube-top-1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7DD3FC" />
-      <stop offset="100%" stop-color="#38BDF8" />
-    </linearGradient>
-    <linearGradient id="cube-left-1" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284C7" />
-      <stop offset="100%" stop-color="#0F172A" />
-    </linearGradient>
-    <linearGradient id="cube-right-1" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#6366F1" />
-      <stop offset="100%" stop-color="#1E1B4B" />
-    </linearGradient>
-    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.72" />
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.52" />
-    </linearGradient>
-    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="14" result="b" />
-      <feMerge>
-        <feMergeNode in="b" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-    <filter id="shadow3d" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.6" />
-    </filter>
-  </defs>
+<div align="center">
+  <!-- Self-Hosted High-Resolution Animated Header Banner -->
+  <a href="https://github.com/ilyasaitbel">
+    <img src="https://raw.githubusercontent.com/ilyasaitbel/ilyasaitbel/main/header.svg" width="100%" alt="Ilyas Ait Benlhoussain - Header Banner" />
+  </a>
 
-  <style>
-    @keyframes floatA {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-10px); }
-    }
-    @keyframes floatB {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(10px); }
-    }
-    .cube-a { animation: floatA 5s ease-in-out infinite; }
-    .cube-b { animation: floatB 6s ease-in-out infinite; }
-    .title {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      font-weight: 900;
-      font-size: 52px;
-      letter-spacing: -0.6px;
-    }
-    .subtitle {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      font-weight: 500;
-      font-size: 20px;
-      fill: #CBD5E1;
-      letter-spacing: 0.6px;
-    }
-    .mono {
-      font-family: 'Fira Code', 'Courier New', monospace;
-      font-size: 12px;
-      font-weight: 700;
-      fill: #38BDF8;
-      letter-spacing: 1.2px;
-    }
-    .pill {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      font-size: 13px;
-      font-weight: 600;
-      fill: #F1F5F9;
-    }
-  </style>
+  <br/>
 
-  <!-- Base Frame -->
-  <rect width="1200" height="340" rx="18" fill="url(#bg)" />
-  <rect x="1" y="1" width="1198" height="338" rx="17" fill="none" stroke="url(#neon)" stroke-width="1.5" opacity="0.45" />
+  <!-- Animated Typing SVG -->
+  <a href="https://github.com/ilyasaitbel">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=%F0%9F%A4%96+AI+%26+Full-Stack+Developer+%40+YouCode+(UM6P);%F0%9F%A7%A0+Agentic+AI%2C+Multi-Agent+Systems+%26+MCP+Architecture;%E2%9A%A1+LLMs%2C+Fine-Tuning+(QLoRA)%2C+RAG+%26+Vector+Databases;%F0%9F%9A%80+PyTorch+%E2%80%A2+TensorFlow+%E2%80%A2+LangChain+%E2%80%A2+LangGraph;%F0%9F%92%BB+Production+Systems+(FastAPI+%2F+React+%2F+Laravel);%E2%9C%A8+Turning+AI+Research+into+Scalable+Products" alt="Typing SVG" />
+  </a>
 
-  <!-- 3D Perspective Horizon Floor Grid -->
-  <g stroke="#38BDF8" stroke-opacity="0.14" stroke-width="1">
-    <line x1="0" y1="255" x2="1200" y2="255" />
-    <line x1="0" y1="275" x2="1200" y2="275" />
-    <line x1="0" y1="300" x2="1200" y2="300" />
-    <line x1="0" y1="328" x2="1200" y2="328" />
-    <line x1="600" y1="230" x2="40" y2="340" />
-    <line x1="600" y1="230" x2="220" y2="340" />
-    <line x1="600" y1="230" x2="410" y2="340" />
-    <line x1="600" y1="230" x2="600" y2="340" />
-    <line x1="600" y1="230" x2="790" y2="340" />
-    <line x1="600" y1="230" x2="980" y2="340" />
-    <line x1="600" y1="230" x2="1160" y2="340" />
-  </g>
+  <br/>
 
-  <!-- Ambient Glows -->
-  <circle cx="170" cy="145" r="130" fill="#38BDF8" opacity="0.11" filter="url(#glow)" />
-  <circle cx="1030" cy="155" r="140" fill="#A855F7" opacity="0.11" filter="url(#glow)" />
+  <!-- Profile Status & Identity Badges -->
+  <p align="center">
+    <img src="https://komarev.com/ghpvc/?username=ilyasaitbel&label=PROFILE%20VIEWS&color=0969DA&style=for-the-badge&logo=github&logoColor=white" alt="Profile Views" />
+    <img src="https://img.shields.io/badge/Education-YouCode%20(UM6P)-0052CC?style=for-the-badge&logo=academia&logoColor=white" alt="YouCode UM6P" />
+    <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%26%20LLMs-7928CA?style=for-the-badge&logo=robotframework&logoColor=white" alt="AI Focus" />
+    <img src="https://img.shields.io/badge/Morocco-%F0%9F%87%B2%F0%9F%87%A6-161B22?style=for-the-badge" alt="Location Morocco" />
+    <img src="https://img.shields.io/badge/Open%20To-AI%20%26%20Full--Stack%20Roles-22C55E?style=for-the-badge" alt="Open To Work" />
+  </p>
 
-  <!-- Left 3D Isometric Stack -->
-  <g class="cube-a" filter="url(#shadow3d)">
-    <!-- Large Cube -->
-    <g transform="translate(135, 115)">
-      <polygon points="0,-42 46,-18 0,6 -46,-18" fill="url(#cube-top-1)" />
-      <polygon points="-46,-18 0,6 0,60 -46,36" fill="url(#cube-left-1)" />
-      <polygon points="46,-18 0,6 0,60 46,36" fill="url(#cube-right-1)" />
-      <polyline points="0,-42 46,-18 46,36 0,60 -46,36 -46,-18 0,-42" fill="none" stroke="#BAE6FD" stroke-opacity="0.55" stroke-width="1.2" />
-    </g>
-    <!-- Small Floating Accent Cube -->
-    <g transform="translate(215, 72)">
-      <polygon points="0,-20 22,-8 0,4 -22,-8" fill="#E879F9" />
-      <polygon points="-22,-8 0,4 0,28 -22,16" fill="#7E22CE" />
-      <polygon points="22,-8 0,4 0,28 22,16" fill="#4338CA" />
-    </g>
-  </g>
+  <!-- Quick Social Links -->
+  <p align="center">
+    <a href="https://www.linkedin.com/in/ilyas-ait-benlhoussain/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://www.instagram.com/say._ilyas_.bel" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
+    <a href="mailto:benlhoussain.ilyas@gmail.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/ilyasaitbel?tab=repositories">
+      <img src="https://img.shields.io/badge/Portfolio-30+_Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    </a>
+  </p>
+</div>
 
-  <!-- Right 3D Isometric Stack -->
-  <g class="cube-b" filter="url(#shadow3d)">
-    <g transform="translate(1060, 125)">
-      <polygon points="0,-42 46,-18 0,6 -46,-18" fill="url(#cube-top-1)" />
-      <polygon points="-46,-18 0,6 0,60 -46,36" fill="url(#cube-left-1)" />
-      <polygon points="46,-18 0,6 0,60 46,36" fill="url(#cube-right-1)" />
-      <polyline points="0,-42 46,-18 46,36 0,60 -46,36 -46,-18 0,-42" fill="none" stroke="#BAE6FD" stroke-opacity="0.55" stroke-width="1.2" />
-    </g>
-    <g transform="translate(975, 200)">
-      <polygon points="0,-18 20,-7 0,4 -20,-7" fill="#38BDF8" />
-      <polygon points="-20,-7 0,4 0,25 -20,14" fill="#0369A1" />
-      <polygon points="20,-7 0,4 0,25 20,14" fill="#312E81" />
-    </g>
-  </g>
+---
 
-  <!-- Central 3D Glass Card -->
-  <g filter="url(#shadow3d)">
-    <rect x="255" y="34" width="690" height="238" rx="20" fill="url(#glass)" stroke="url(#neon)" stroke-opacity="0.4" stroke-width="1.4" />
-  </g>
+### 💫 About Me
 
-  <!-- Top Pill -->
-  <g transform="translate(435, 54)">
-    <rect width="330" height="30" rx="15" fill="#0B1120" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.1" />
-    <circle cx="20" cy="15" r="4.5" fill="#22C55E">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
-    </circle>
-    <text x="36" y="19.5" class="mono">YOUCODE (UM6P) • MOROCCO 🇲🇦</text>
-  </g>
+<table>
+  <tr>
+    <td width="60%" valign="top">
 
-  <!-- 3D Extruded Shadow Title + Neon Foreground -->
-  <text x="603" y="146" text-anchor="middle" class="title" fill="#090D16" opacity="0.85">Ilyas Ait Benlhoussain</text>
-  <text x="600" y="143" text-anchor="middle" class="title" fill="url(#neon)" filter="url(#glow)">Ilyas Ait Benlhoussain</text>
+```python
+from dataclasses import dataclass
 
-  <!-- Subtitle -->
-  <text x="600" y="182" text-anchor="middle" class="subtitle">Junior AI &amp; Full-Stack Developer • Agentic Systems &amp; Web</text>
+@dataclass
+class IlyasAitBenlhoussain:
+    role: str = "AI & Full-Stack Software Engineer"
+    education: str = "YouCode (UM6P) — AI & Web Engineering"
+    location: str = "Morocco 🇲🇦"
+    core_focus: tuple = (
+        "Agentic AI & Multi-Agent Workflows (MCP, LangGraph)",
+        "LLMs, RAG Pipelines & QLoRA Fine-Tuning",
+        "High-Scale APIs & Web Apps (FastAPI, Laravel, React)",
+        "MLOps & Data Pipelines (MLflow, DVC, Docker)"
+    )
+    motto: str = "Bridging AI research with production-grade software."
+```
 
-  <!-- 3D Raised Tech Pills -->
-  <g transform="translate(285, 208)">
-    <rect x="0" y="3" width="122" height="36" rx="18" fill="#020617" />
-    <rect x="0" y="0" width="122" height="36" rx="18" fill="#161F33" stroke="#38BDF8" stroke-opacity="0.45" />
-    <text x="61" y="22.5" text-anchor="middle" class="pill">🤖 Agentic AI</text>
+- 🤖 **Generative & Agentic AI:** Multi-agent orchestration, **RAG**, Embeddings, Vector DBs, & **QLoRA** fine-tuning.
+- ⚙️ **Machine Learning & MLOps:** Classification, Regression, Clustering (RFM/PCA) tracked via **MLflow & DVC**.
+- 🌐 **Full-Stack Architecture:** Modular REST APIs with **FastAPI**, **Node.js**, & **Laravel**, paired with **React & Tailwind CSS**.
+- 🛡️ **Safety & Quality:** Automated testing (**Pytest, PHPUnit**), prompt-injection guardrails, and CI/CD pipelines.
 
-    <rect x="132" y="3" width="126" height="36" rx="18" fill="#020617" />
-    <rect x="132" y="0" width="126" height="36" rx="18" fill="#161F33" stroke="#818CF8" stroke-opacity="0.45" />
-    <text x="195" y="22.5" text-anchor="middle" class="pill">⚡ LLMs &amp; RAG</text>
+</td>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" alt="Developer Coding Animation" />
+      <br/><br/>
+      <sub><b>"Build systems that think, scale, and stay reliable."</b></sub>
+    </td>
+  </tr>
+</table>
 
-    <rect x="268" y="3" width="120" height="36" rx="18" fill="#020617" />
-    <rect x="268" y="0" width="120" height="36" rx="18" fill="#161F33" stroke="#E879F9" stroke-opacity="0.45" />
-    <text x="328" y="22.5" text-anchor="middle" class="pill">🧠 ML / MLOps</text>
+---
 
-    <rect x="398" y="3" width="112" height="36" rx="18" fill="#020617" />
-    <rect x="398" y="0" width="112" height="36" rx="18" fill="#161F33" stroke="#38BDF8" stroke-opacity="0.45" />
-    <text x="454" y="22.5" text-anchor="middle" class="pill">🚀 FastAPI</text>
+### 🛠️ Tech Stack & Arsenal
 
-    <rect x="520" y="3" width="110" height="36" rx="18" fill="#020617" />
-    <rect x="520" y="0" width="110" height="36" rx="18" fill="#161F33" stroke="#818CF8" stroke-opacity="0.45" />
-    <text x="575" y="22.5" text-anchor="middle" class="pill">⚛️ React</text>
-  </g>
-</svg>
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,fastapi,postgres,docker,linux,git,github,js,ts,react,nodejs,express,php,laravel,tailwind,mysql,c&perline=10&theme=dark" alt="Tech Stack Icons" />
+  </a>
+</div>
+
+<br/>
+
+<details open>
+<summary><b>🔍 Detailed Stack Breakdown by Domain</b></summary>
+<br/>
+
+| Domain | Technologies, Frameworks & Tools |
+| :--- | :--- |
+| **Generative AI & Agents** | ![LLMs](https://img.shields.io/badge/LLMs-000000?style=flat-square&logo=openai&logoColor=white) ![Agentic AI](https://img.shields.io/badge/Agentic_AI-7928CA?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-121212?style=flat-square) ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-4A154B?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-0052CC?style=flat-square) ![QLoRA](https://img.shields.io/badge/Fine--Tuning_(QLoRA)-FF6F00?style=flat-square) ![Vector DBs](https://img.shields.io/badge/Vector_DBs-2496ED?style=flat-square) ![MCP](https://img.shields.io/badge/MCP_Protocol-38BDF8?style=flat-square) |
+| **ML & Data Science** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![NLP](https://img.shields.io/badge/NLP-4CAF50?style=flat-square) ![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C6BC0?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
+| **Web & APIs** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white) |
+| **MLOps, DevOps & DBs** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![DVC](https://img.shields.io/badge/DVC-945DD6?style=flat-square&logo=dvc&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+| **Testing & AI Safety** | ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![PHPUnit](https://img.shields.io/badge/PHPUnit-2E5A88?style=flat-square&logo=php&logoColor=white) ![AI Guardrails](https://img.shields.io/badge/AI_Guardrails-E11D48?style=flat-square) ![Prompt Defense](https://img.shields.io/badge/Prompt_Defense-8B5CF6?style=flat-square) ![Agile Scrum](https://img.shields.io/badge/Agile_Scrum_UML-22C55E?style=flat-square) |
+
+</details>
+
+---
+
+### 🚀 Featured Projects (+30 Repositories)
+
+<div align="center">
+
+#### 🤖 AI & Machine Learning Engineering
+
+| Project | Description | Stack | Link |
+| :--- | :--- | :--- | :---: |
+| 📊 **Customer Segmentation & RFM** | ML analytics engine applying RFM indicators, K-Means clustering, PCA & experiment tracking with MLflow. | `Python` `Scikit-Learn` `Streamlit` `MLflow` `Pytest` | [**Explore ↗**](https://github.com/ilyasaitbel/customer-segmentation) |
+| ✈️ **Flight Price Prediction** | End-to-end regression pipeline predicting airfare prices with feature engineering & interactive UI. | `Python` `Pandas` `Scikit-Learn` `Streamlit` | [**Explore ↗**](https://github.com/ilyasaitbel/flight-price-ml) |
+
+#### 🌐 Full-Stack & Production Systems
+
+| Project | Description | Stack | Link |
+| :--- | :--- | :--- | :---: |
+| 🎬 **ILYNEX (Movie & Anime Tracker)** | Full-stack streaming/tracking platform with automated anime episode release detection, multi-server health probing & TMDB/AniList sync. | `React 19` `Laravel 12` `MySQL` `Docker` | [**Explore ↗**](https://github.com/ilyasaitbel/Movie_Tracker) |
+| 🥗 **SmartMeal Platform** | Full-stack meal planning & ordering web app with Laravel Sanctum authentication & modular REST APIs. | `Laravel` `React.js` `MySQL` `REST API` | [**Explore ↗**](https://github.com/ilyasaitbel/SmartMeal-Laravel-API-React-) |
+| 🏥 **Hospital Queue Management** | Real-time patient queue orchestration, smart ticket routing & live consultation workflow system. | `PHP` `Laravel` `MySQL` `PHPUnit` | [**Explore ↗**](https://github.com/ilyasaitbel/Plateforme-de-gestion-des-files-d-attente-H-pital-local) |
+| 🏠 **EasyColoc** | Modern colocation & shared housing platform with listings, expense tracking & roommate workflows. | `PHP` `Laravel` `Blade` `MySQL` | [**Explore ↗**](https://github.com/ilyasaitbel/Plateforme-Web-de-Gestion-de-Colocation-EasyColoc) |
+| 💳 **OOP Payment System** | Object-oriented payment architecture implementing SOLID principles & extensible design patterns. | `PHP 8` `OOP` `Design Patterns` | [**Explore ↗**](https://github.com/ilyasaitbel/Syst-me-de-Paiement-Orient-Objet) |
+| 🏢 **Staff Manager** | Interactive employee management workspace featuring live filtering & asynchronous AJAX actions. | `JavaScript` `AJAX` `Bootstrap` | [**Explore ↗**](https://github.com/ilyasaitbel/Workspace_Staff_Manager) |
+
+<br/>
+
+<a href="https://github.com/ilyasaitbel?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_All_30+_Repositories-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="All Repositories" />
+</a>
+
+</div>
+
+---
+
+### 📊 GitHub Activity & Analytics
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <img src="https://github-stats-extended.vercel.app/api?username=ilyasaitbel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" alt="GitHub Stats" width="100%" />
+      </td>
+      <td align="center" width="50%">
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=ilyasaitbel&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" width="100%" />
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ilyasaitbel&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" width="65%" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+### 🐍 Contribution Activity Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ilyasaitbel/ilyasaitbel/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+</div>
+
+---
+
+### 💬 Daily Dev Byte
+
+<div align="center">
+  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder&bgColor=0D1117&textColor=94A3B8" alt="Random Dev Joke" />
+</div>
+
+---
+
+### 🤝 Connect & Collaborate
+
+<div align="center">
+  <p>Interested in collaborating on <b>AI Agents, LLMs, or Full-Stack Engineering</b>? Let's build something impactful!</p>
+
+  <a href="https://www.linkedin.com/in/ilyas-ait-benlhoussain/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/say._ilyas_.bel" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  &nbsp;
+  <a href="mailto:benlhoussain.ilyas@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/ilyasaitbel">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</div>
+
+<br/>
+
+<!-- Animated Footer Wave Banner -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ilyasaitbel/ilyasaitbel/main/footer.svg" width="100%" alt="Footer Banner" />
+</div>
